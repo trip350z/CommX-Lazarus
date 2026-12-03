@@ -149,7 +149,7 @@ procedure Register;
 implementation
 
 uses
-  Math
+  Math, LResources
   {$IFDEF MSWINDOWS}, Windows{$ENDIF}
   {$IFDEF UNIX}, BaseUnix, Termio{$ENDIF};
 
@@ -722,5 +722,8 @@ procedure Register;
 begin
   RegisterComponents('LIB-X', [TCommX]);
 end;
+
+initialization
+  {$I commxpalette.lrs}
 
 end.
