@@ -22,7 +22,7 @@ Windows x64, Linux GTK2, and macOS Intel Cocoa passed [the publication-validatio
 1. Clone or download the **whole repository**, including `vendor/synapse`.
 2. In Lazarus, choose **Package → Open package file** and open `commxlcl.lpk`.
 3. Compile, then choose **Use → Install** and rebuild the IDE.
-4. Find `TCommX` on the **LIB-X** component palette.
+4. Find `TCommX` on the **164SYSTEMS** component palette.
 
 For runtime-only use, add the repository root and `vendor/synapse` to the project's unit search path, and `vendor/synapse` to its include search path. Add `CommX` to `uses`.
 
