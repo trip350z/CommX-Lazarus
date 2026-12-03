@@ -10,7 +10,7 @@ Windows・Linux・macOSでビルドするソース構成を用意しています
 1. このCommXフォルダー全体をコピーします。vendor/synapseも必要です。
 2. Lazarusの「パッケージ → パッケージファイルを開く」でcommxlcl.lpkを開きます。
 3. コンパイルし、「使用 → インストール」でIDEを再構築します。
-4. LIB-XパレットにTCommXが追加されます。
+4. 164SYSTEMSパレットにTCommXが追加されます。
 
 WindowsではPowerShellから `./build.ps1 -WidgetSet win32` でも一式をビルドできます。lazbuildがPATHにない場合は `-LazBuild` で実行ファイルを指定します。
 
