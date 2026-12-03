@@ -720,7 +720,7 @@ begin RequireClosed; FXoffChar := Value; end;
 
 procedure Register;
 begin
-  RegisterComponents('LIB-X', [TCommX]);
+  RegisterComponents('164SYSTEMS', [TCommX]);
 end;
 
 initialization
